@@ -1,0 +1,39 @@
+
+body {
+    background-color: #101020;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #00ffff;
+    font-size: 38px;
+}
+
+h2 {
+    color: #bd5cff;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+a {
+    display: inline-block;
+    color: #101020;
+    background-color: #00ffff;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+a:hover {
+    background-color: #ff6ec7;
+}
+
+h2, p {
+    margin-bottom: 20px;
+}
